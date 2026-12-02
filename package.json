@@ -1,0 +1,17 @@
+{
+  "name": "practicum-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright MCP and CLI launchers for Yandex Practicum",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "practicum": "./practicum.cjs",
+    "practicum-mcp": "./practicum-mcp.cjs"
+  },
+  "dependencies": {
+    "@playwright/cli": "0.1.25",
+    "@playwright/mcp": "0.0.86"
+  }
+}
