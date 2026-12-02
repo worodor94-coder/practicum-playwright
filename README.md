@@ -5,7 +5,7 @@
 ## Зависимости
 
 - Node.js 20 или новее, npm и Git.
-- Google Chrome с [Playwright Extension](https://github.com/microsoft/playwright-mcp/blob/main/extension/README.md). Используйте профиль Chrome `Default` и войдите в [Яндекс Практикум](https://practicum.yandex.ru/) в этом профиле.
+- Google Chrome с [Playwright Extension](https://github.com/microsoft/playwright-mcp#browser-extension). Используйте профиль Chrome `Default` и войдите в [Яндекс Практикум](https://practicum.yandex.ru/) в этом профиле.
 - Установленный Codex или Claude Code для работы с MCP. Для CLI достаточно Chrome, расширения и Node.js.
 
 В PowerShell скачайте репозиторий и установите зависимости:
